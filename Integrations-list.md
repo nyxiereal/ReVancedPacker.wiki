@@ -5,6 +5,7 @@ ADS:
 - general-resource-ads - Remove general ads from resources
 INTEGRATIONS:
 - seekbar-tapping - Enable tapping on the seekbar of the Player
+
 LAYOUT:
 - amoled - Enable Pure/Pitch Black theme
 - premium-heading - Change YouTube logo to Premium logo
