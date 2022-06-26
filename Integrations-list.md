@@ -17,6 +17,7 @@ LAYOUT:
 - old-quality-layout - Brings back old quality layout
 - hide-reels - Hides reels
 - disable-shorts-button - Disable shorts button
+
 MISC:
 - integrations - Needed for most of other integrations (added automatically)
 - resource-id-mapping-provider-resource-patch-dependency - Acts as resource dependency
