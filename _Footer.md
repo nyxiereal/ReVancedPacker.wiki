@@ -1,0 +1,1 @@
+Guide: https://github.com/xemulat/ReVancedPacker/wiki/How-to-use-this-program-(guide)
