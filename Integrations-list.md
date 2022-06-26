@@ -21,7 +21,7 @@ MISC:
 - microg-support - Enable MicroG support
 - locale-config-fix - Fix an compilation error
 
-Unsupported (only for yt music!):
+# Unsupported (only for yt music!):
 - background-play
 - exclusive-audio-playback
 - codect-unlock
