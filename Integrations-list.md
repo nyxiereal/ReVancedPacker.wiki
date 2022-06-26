@@ -16,7 +16,14 @@ LAYOUT:
 - hide-reels - Hides reels
 - disable-shorts-button - Disable shorts button
 MISC:
-- integrations - Needed for most of other integrations
+- integrations - Needed for most of other integrations (added automatically)
 - resource-id-mapping-provider-resource-patch-dependency - Acts as resource dependency
 - microg-support - Enable MicroG support
 - locale-config-fix - Fix an compilation error
+
+Unsupported (only for yt music!):
+- background-play
+- exclusive-audio-playback
+- codect-unlock
+- upgrade-button-remover
+- tasteBuilder-remover
