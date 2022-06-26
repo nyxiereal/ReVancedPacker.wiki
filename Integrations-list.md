@@ -3,6 +3,7 @@ ADS:
 - video-ads - Remove ads from YouTube Player
 - general-ads - Remove general ads from bytecode
 - general-resource-ads - Remove general ads from resources
+
 INTEGRATIONS:
 - seekbar-tapping - Enable tapping on the seekbar of the Player
 
