@@ -15,7 +15,7 @@
 
 a - Use '1' Stable for better expreience (beta is often broken)
 
-b - Use '2' Disabling it will add --expreimental at the end
+b - Use '2' Disabling it will add --experimental at the end
 
 c - Use '1' If you don't have MicroG
 
