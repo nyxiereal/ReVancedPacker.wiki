@@ -1,4 +1,4 @@
-## Version 1.7
+## Version 2.2 in progress don't worry my dudes 
 1. Download latest release: [here](https://github.com/xemulat/ReVancedPacker/releases/latest)
 
 ![image](https://user-images.githubusercontent.com/98595166/175820642-93e39d12-498a-4fa2-bf69-58837aed3f93.png)
